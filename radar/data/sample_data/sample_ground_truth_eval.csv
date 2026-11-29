@@ -1,0 +1,8 @@
+frame_id,timestamp,true_target_id,distance_m,radial_velocity_mps,direction,angle_deg,in_blindspot_zone,is_negative_evaluation_unit
+0,0.0,1,24.0,4.0,APPROACHING,3.0,False,False
+1,0.1,1,23.6,4.0,APPROACHING,3.0,False,False
+2,0.2,1,23.2,4.0,APPROACHING,3.0,False,False
+3,0.3,1,14.8,4.0,APPROACHING,3.0,True,False
+4,0.4,1,14.4,4.0,APPROACHING,3.0,True,False
+5,0.5,,,,,,,True
+

@@ -1,0 +1,5 @@
+2026-11-29T21:17:12+0530 | INFO | blindspot_ai.zone_detection | Zone 'left_blindspot' marked UNAVAILABLE: Zone LEFT_SIDE lies outside the +/-15 deg FOV of the RIGHT-mounted sensor.
+2026-11-29T21:17:12+0530 | INFO | blindspot_ai.simulator | SIMULATED radar connected | scenario=entering_blindspot | seed=42 | rate=10.00 Hz
+2026-11-29T21:17:12+0530 | INFO | blindspot_ai.tracker | Created software track_id=1 at d=24.08m
+2026-11-29T21:17:12+0530 | INFO | blindspot_ai.risk | Risk changed: None -> SAFE | SAFE: No valid target detected in monitored blind-spot zones.
+2026-11-29T21:17:12+0530 | INFO | blindspot_ai.simulator | SIMULATED radar disconnected | scenario=entering_blindspot

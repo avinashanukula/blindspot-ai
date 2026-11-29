@@ -1,0 +1,68 @@
+# BLINDSPOT AI — Heavy-Vehicle Blind-Spot Zone Configuration (Prototype Defaults)
+# Vehicle coordinate system (SI metres, degrees):
+#   Origin (0, 0): Center of rear axle
+#   +X: Forward along vehicle longitudinal centerline (m)
+#   +Y: Left lateral side (m); -Y: Right lateral side (m)
+#   Yaw psi (deg): CCW from +X (0=forward, +90=left, +/-180=rearward, -90=right)
+#
+# NOTE: A single HLK-LD2451 has horizontal FOV +/-15 deg (vertical +/-7 deg).
+# Zones outside the configured sensor's observable FOV are automatically marked
+# UNAVAILABLE / UNSUPPORTED by zone_configuration.py.
+
+vehicle:
+  name: heavy_truck_prototype
+  length_m: 12.0
+  width_m: 2.5
+  rear_overhang_m: 2.2
+
+sensor_mount:
+  mount_id: right_side_mirror_rearward
+  mounted_side: RIGHT
+  x_m: 7.5
+  y_m: -1.25
+  yaw_deg: -168.0
+  horizontal_fov_half_deg: 15.0
+  min_valid_range_m: 1.0
+  max_valid_range_m: 60.0
+  angle_supported: true
+  angle_sign: 1
+
+timing:
+  freshness_threshold_s: 0.5
+  warning_persistence_s: 0.4
+  warning_release_s: 0.8
+
+zones:
+  - zone_id: right_blindspot
+    name: Right-Side Heavy Vehicle Blind Spot
+    zone_type: RIGHT_SIDE
+    x_min_m: -2.5
+    x_max_m: 7.0
+    y_min_m: -4.8
+    y_max_m: -1.25
+    min_range_m: 1.0
+    max_range_m: 20.0
+    enabled: true
+
+  - zone_id: left_blindspot
+    name: Left-Side Heavy Vehicle Blind Spot
+    zone_type: LEFT_SIDE
+    x_min_m: -2.5
+    x_max_m: 7.0
+    y_min_m: 1.25
+    y_max_m: 4.8
+    min_range_m: 1.0
+    max_range_m: 20.0
+    enabled: true
+
+  - zone_id: rear_right_approach
+    name: Rear-Right Approach Corridor (Custom)
+    zone_type: CUSTOM
+    x_min_m: -25.0
+    x_max_m: -2.5
+    y_min_m: -6.5
+    y_max_m: -0.5
+    min_range_m: 8.0
+    max_range_m: 38.0
+    enabled: true
+

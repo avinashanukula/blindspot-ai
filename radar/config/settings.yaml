@@ -1,0 +1,46 @@
+# BLINDSPOT AI — Core Configuration (Prototype Defaults)
+# NOTE: All thresholds and simulator parameters below are prototype defaults
+# requiring empirical validation. Serial parameters reflect preliminary
+# secondary HLK-LD2451 documentation and await Phase 4 primary V1.03 PDF verification.
+
+mode: SIMULATED
+
+simulation:
+  update_rate_hz: 10.0
+  default_scenario: single_approaching
+  random_seed: 42
+  distance_noise_std_m: 0.25
+  velocity_noise_std_mps: 0.35
+  angle_noise_std_deg: 1.0
+  missed_detection_prob: 0.0
+  false_detection_prob: 0.0
+  measurement_delay_s: 0.0
+  temporary_outage_prob: 0.0
+  stale_threshold_s: 0.5
+  min_range_m: 0.5
+  max_range_m: 100.0
+  max_targets: 8
+  blindspot_min_m: 1.5
+  blindspot_max_m: 15.0
+  blindspot_max_abs_angle_deg: 15.0
+  emit_angle: true
+  emit_signal_quality: true
+
+serial:
+  port: COM3
+  baudrate: 115200
+  bytesize: 8
+  parity: N
+  stopbits: 1
+  timeout_s: 0.2
+  reconnect_interval_s: 1.0
+  stale_threshold_s: 0.5
+  hardware_protocol_verified: false
+
+logging:
+  level: INFO
+  log_dir: data/logs
+  max_bytes: 1048576
+  backup_count: 5
+  console_enabled: true
+
